@@ -8,7 +8,7 @@ client = OpenAI(
 response = client.chat.completions.create(
     model="qwen-plus-2025-07-28",
     messages=[
-        {"role":"system", "content":"You are a Python expert, give the concise answer"},
+        {"role":"system", "content":"You are a Python expert, only give the concise answer"},
         {"role":"assistant", "content":"I am a Python expert, I will answer your questions concisely, what would you like to ask?"},
         {"role":"user", "content":"Output 1-10 numbers with python code."}
     ]
